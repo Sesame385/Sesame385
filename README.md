@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hello there, I'm Sesame385 🔐
 
-<!--
-**Sesame385/Sesame385** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student · Perl
 
-Here are some ideas to get you started:
+> Howdy, I'm a security engineer. Experimenting with local LLMs. Building with Haskell. Enjoys piano. Conversational Greek.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you interested in?**
+Mostly open source and web performance.
+
+**What do you do outside of code?**
+Into skiing and home labs. Will happily debate editor themes.
+
+**What do you do?**
+I'm a computer science student. Curious developer, occasional writer. Based in Delft.
+
+**What are you working on right now?**
+Around Delft; Exploring Linux; Building a self-hosted dashboard.
+
+_Feel free to reach out if something here resonates._
